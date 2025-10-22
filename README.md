@@ -10,9 +10,5 @@ In this game, the player must survive waves of monsters attacking from all direc
 - Clean UI and game-over flow  
 - Developed using Python & Pygame  
 
-## Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Muhammad-Ali-stack/GameCon-clone.git
-   pip install pygame
-   python main.py
+
+
